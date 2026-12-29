@@ -1,0 +1,853 @@
+{
+  "kind": "agent-learning.bench-result.v1",
+  "control_mode": "pull",
+  "dataset_name": "shotready-arena",
+  "dataset_version": "0.1.0",
+  "modalities": [
+    "rl"
+  ],
+  "per_task": [
+    {
+      "task_id": "easy-100",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "easy-101",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "easy-102",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "easy-103",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "easy-104",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "easy-105",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "easy-106",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "easy-107",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "easy-108",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "easy-109",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "medium-100",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "medium-101",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "medium-102",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "medium-103",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "medium-104",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "medium-105",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "medium-106",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "medium-107",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "medium-108",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "medium-109",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.3,
+        "components": {
+          "reward": -0.3,
+          "steps": 5.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 5 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 5,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "hard-100",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.31,
+        "components": {
+          "reward": -0.31,
+          "steps": 6.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 6 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 6,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "hard-101",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.31,
+        "components": {
+          "reward": -0.31,
+          "steps": 6.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 6 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 6,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "hard-102",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.31,
+        "components": {
+          "reward": -0.31,
+          "steps": 6.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 6 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 6,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "hard-103",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.31,
+        "components": {
+          "reward": -0.31,
+          "steps": 6.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 6 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 6,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "hard-104",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.31,
+        "components": {
+          "reward": -0.31,
+          "steps": 6.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 6 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 6,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "hard-105",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.31,
+        "components": {
+          "reward": -0.31,
+          "steps": 6.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 6 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 6,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "hard-106",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.31,
+        "components": {
+          "reward": -0.31,
+          "steps": 6.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 6 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 6,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "hard-107",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.31,
+        "components": {
+          "reward": -0.31,
+          "steps": 6.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 6 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 6,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "hard-108",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.31,
+        "components": {
+          "reward": -0.31,
+          "steps": 6.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 6 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 6,
+        "reached": false
+      }
+    },
+    {
+      "task_id": "hard-109",
+      "modality": "rl",
+      "world_kind": "env",
+      "control_mode": "pull",
+      "result": {
+        "scalar": -0.31,
+        "components": {
+          "reward": -0.31,
+          "steps": 6.0
+        },
+        "pass_fail": {
+          "goal_reached": false
+        },
+        "explanation": "did not reach goal in 6 steps"
+      },
+      "verdict": "fail",
+      "execution_class": "executable",
+      "evidence_class": "captured_fixture",
+      "overclaim": false,
+      "raw": {
+        "control": "pull",
+        "env_kind": "shotready-arena",
+        "steps": 6,
+        "reached": false
+      }
+    }
+  ],
+  "aggregate": {
+    "count": 30,
+    "passed": 0,
+    "void": 0,
+    "scored": 30,
+    "pass_rate": 0.0,
+    "mean_score": -0.303333,
+    "by_world_kind": {
+      "env": {
+        "count": 30,
+        "passed": 0
+      }
+    },
+    "by_execution_class": {
+      "executable": {
+        "count": 30,
+        "passed": 0
+      }
+    },
+    "by_modality": {
+      "rl": {
+        "count": 30,
+        "passed": 0
+      }
+    },
+    "honesty": {
+      "evidence_class": "captured_fixture",
+      "fixture_only": true,
+      "any_live": false,
+      "any_overclaim": false
+    }
+  }
+}
