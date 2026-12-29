@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ShotReady Arena — Agent Reliability Lab</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top"><div class="brand"><span class="logo">✳</span><div><strong>SHOTREADY</strong><small>ARENA / AGENT RELIABILITY LAB</small></div></div><span class="pill"><i></i> DETERMINISTIC SIMULATION</span></header>
+<main>
+<section class="intro"><div><p class="eyebrow">FUTURE AGI HACKS · TRACK 05</p><h1>Can an agent really<br><em>finish the job?</em></h1><p>A production handoff simulator. Agents must verify licenses, follow the current brief, inspect their export, and obtain approval before delivery.</p></div><div class="mark"><div class="rings">◎</div><span>V.01 / LIVE TOOL LOOP</span><strong>VERIFY<br>BEFORE<br>DELIVERY.</strong></div></section>
+<section class="score" aria-label="Actual benchmark results"><div><span class="eyebrow">FUTURE AGI BENCHMARK</span><h2>30 tasks × 4 policies</h2><p id="benchSource">Loading native ALK evidence…</p></div><div class="scoreCards" id="scores"></div></section>
+<section class="control"><div><p class="eyebrow">01 / CONFIGURE EPISODE</p><h2>Run a new simulation</h2></div><div class="inputs"><label>Difficulty<select id="level"><option>easy</option><option>medium</option><option selected>hard</option></select></label><label>Policy<select id="policy"><option value="careful">Careful agent</option><option value="noop">No-op agent</option><option value="shortcut">Shortcut agent</option><option value="before_fix">Unverified baseline</option></select></label><label>Seed<input id="seed" type="number" min="0" max="2147483647" value="537"></label><button id="run">Run episode <span>↗</span></button></div></section>
+<section class="workspace" id="workspace"><article class="panel state"><div class="panelTitle"><p class="eyebrow">02 / WORLD STATE</p><span id="status" class="tag">READY</span></div><h2>Delivery readiness</h2><div id="preview" class="preview"><div class="viewframe"><span>WAITING FOR RUN</span><b>▶</b><small>SIMULATED EXPORT</small></div></div><div id="details" class="details"></div><div id="checks" class="checks"></div></article><article class="panel live"><div class="panelTitle"><p class="eyebrow">03 / EXECUTION TRACE</p><span id="stepLabel" class="tag">0 / 0</span></div><h2>Agent actions</h2><div class="playback"><button id="play" disabled>▶ Play</button><button id="prev" disabled>←</button><input id="scrub" type="range" min="0" max="0" value="0" disabled><button id="next" disabled>→</button></div><ol id="trace" class="trace"><li class="empty">Run a fresh episode to see actual tool calls.</li></ol></article></section>
+<section class="foot"><p>Real code, synthetic world. Benchmark results are saved ALK pull-run results. Each new episode runs the Python environment. Policies are deterministic reference baselines, not LLM responses.</p><span>pips · Future AGI Hacks 2027</span></section>
+</main><script src="/app.js"></script></body></html>
